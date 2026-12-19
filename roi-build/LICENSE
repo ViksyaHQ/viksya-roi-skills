@@ -1,0 +1,28 @@
+roi.build — Licence
+
+Copyright (c) 2026 Viksya / HV Digi Media. All rights reserved as to the
+skill's arrangement, structure, and documentation.
+
+This skill (SKILL.md, scripts/, assets/, config/, docs/, and this file) is
+provided free of charge. You may:
+
+- Use it for your own professional work, including client engagements.
+- Share it with attribution to Viksya (viksya.com).
+- Adapt it for your own internal use.
+
+You may not:
+
+- Resell this skill or any derivative of it.
+- Offer it under white-label branding as your own product.
+- Remove the Viksya attribution.
+
+This skill works with Viksya's AI Investment ROI Calculator and its
+Location-Adjusted Edition. Those products are licensed separately; see your
+purchase from https://viksya.com and its own licence terms. This skill
+contains none of their formulas, weightings, or calculation logic: it
+writes to labelled input cells and reads back only values the products
+have already computed.
+
+Provided "as is," without warranty of any kind. Outputs are indicative
+estimates based on inputs provided, not financial advice. Questions:
+hello@viksya.com.

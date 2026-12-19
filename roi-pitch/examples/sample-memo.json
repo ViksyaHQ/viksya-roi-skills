@@ -1,0 +1,69 @@
+{
+  "title": "{{program_name}}: investment case",
+  "audience": "Chief Financial Officer",
+  "sections": [
+    {
+      "heading": "Decision requested",
+      "paragraphs": [
+        "We ask the steering committee to approve Gate 1 funding of {{gate1_budget}} for a bounded pilot."
+      ]
+    },
+    {
+      "heading": "The problem",
+      "paragraphs": [
+        "Support teams spend a large share of their time on repetitive queries. Response times are slower than the business wants. This program tests whether an AI assistant can reduce that load."
+      ]
+    },
+    {
+      "heading": "Financial case",
+      "paragraphs": [
+        "The workbook reports a net present value of {{npv}}, an IRR of {{irr}} and a {{horizon_years}}-year ROI of {{roi_5yr}}, with approximate payback of {{payback}}. Benefits total {{total_benefits}} against total investment of {{total_investment}} (benefit-to-cost {{bcr}}).",
+        "The workbook's own recommendation signal reads: {{workbook_recommendation}}."
+      ]
+    },
+    {
+      "heading": "Downside case",
+      "paragraphs": [
+        "Under the Conservative scenario the workbook reports net value of {{cons_net}} and ROI of {{cons_roi}}. With an additional model training cycle included, the AI-adjusted Conservative ROI is {{adj_cons_roi}}. This outcome applies if adoption stays below plan in the first two years."
+      ]
+    },
+    {
+      "heading": "Cost structure",
+      "paragraphs": [
+        "One-time capital in Year 0 is {{capex_year0}}. Recurring cost averages {{avg_run_cost}} a year, {{run_cost_pct}} of total investment. Development cost ranges from {{dev_cost_low}} to {{dev_cost_high}}, with a base of {{dev_cost_base}}."
+      ]
+    },
+    {
+      "heading": "Staged funding",
+      "paragraphs": [
+        "Funding is staged through three gates. The expected investment is {{gate_expected}}, against {{gate_full}} if committed in full, a difference of {{gate_saving_pct}}."
+      ],
+      "bullets": [
+        "Gate 1: pilot resolves a defined share of queries without escalation, agreed with Finance before start",
+        "Gate 2: production metrics reviewed against the Gate 1 baseline",
+        "Gate 3: production metrics reviewed against the Gate 1 baseline"
+      ]
+    },
+    {
+      "heading": "Risks and mitigations",
+      "paragraphs": [
+        "The workbook rates program risk as {{risk_rating}}."
+      ],
+      "bullets": [
+        "Data quality: complete a data audit before build starts.",
+        "Adoption: involve team leads in design and track weekly usage.",
+        "Vendor dependency: negotiate exit terms and keep data portable."
+      ]
+    },
+    {
+      "heading": "Evidence and open validations",
+      "paragraphs": [
+        "Validation of the largest benefit line by Finance is pending."
+      ]
+    }
+  ],
+  "asks": [
+    "Approve Gate 1 funding of {{gate1_budget}}."
+  ],
+  "_note": "Illustrative memo only. Figures are tokens filled from the workbook."
+}

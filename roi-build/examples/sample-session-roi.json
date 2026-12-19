@@ -1,0 +1,70 @@
+{
+  "_note": "Illustrative values only. Not a real organisation. Format reference for the session JSON passed to 'write'.",
+  "_edition": "ROI",
+  "_status": "complete",
+  "program_config": {
+    "program_name": "Support Assistant Pilot",
+    "program_sponsor": "Sponsor A",
+    "organization": "Demo Co",
+    "program_type": "Agentic AI",
+    "program_description": "Illustrative test data",
+    "evaluation_date": "2027-01-15",
+    "evaluation_horizon_years": 5,
+    "discount_rate": 0.1,
+    "annual_cost_inflation": 0.03,
+    "benefit_ramp_y1": 0.4,
+    "benefit_ramp_y2": 0.8,
+    "benefit_ramp_y3plus": 1.0,
+    "risk_high_complexity": 1,
+    "risk_vendor_dependency": 0,
+    "risk_novel_tech": 1,
+    "risk_change_mgmt": 1,
+    "risk_regulatory": 0,
+    "dev_cost_low_adj_pct": -0.2,
+    "dev_cost_high_adj_pct": 0.5
+  },
+  "costs": {
+    "custom_model_dev": [
+      200000,
+      20000
+    ],
+    "platform_saas_subscription": [
+      0,
+      90000
+    ],
+    "change_mgmt_program": [
+      30000,
+      10000
+    ]
+  },
+  "benefits": {
+    "fte_time_savings": 300000,
+    "rework_reduction": 60000,
+    "avoided_headcount_growth": 120000
+  },
+  "scenario_levers": {
+    "benefit_realization_adj_pct": [
+      -0.3,
+      0,
+      0.25
+    ]
+  },
+  "ai_nonlinearity": {
+    "extra_training_cycle_cost": 60000,
+    "include_in_conservative": 1
+  },
+  "gate_planner": {
+    "gate_1": [
+      80000,
+      0.85
+    ],
+    "gate_2": [
+      120000,
+      0.75
+    ],
+    "gate_3": [
+      100000,
+      0.9
+    ]
+  }
+}
