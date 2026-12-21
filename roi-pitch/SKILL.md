@@ -10,7 +10,7 @@ license: Free to use and share with attribution. Not for resale or
   white-label use.
 metadata:
   display-name: "roi.pitch"
-  version: "1.1.1"
+  version: "1.1.2"
   author: "Viksya (viksya.com / HV Digi Media)"
 ---
 

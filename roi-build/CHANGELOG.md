@@ -4,6 +4,11 @@ All notable changes to this skill are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/) and
 [Semantic Versioning](https://semver.org/).
 
+## [1.1.2] — 2026-12-21
+
+### Fixed
+- Genuine ROI Calculator v1.1 files were reported as a different version or as possibly edited. The shipped file shows "v1.0" on its Cover (E8) while its footers and Licence tab say v1.1, and Program Config C28 (Composite Risk Score) is a typed value rather than a formula. Both are now accepted for the standard edition. The Location-Adjusted Edition checks are unchanged.
+
 ## [1.1.1] — 2026-12-19
 
 ### Changed

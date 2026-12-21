@@ -41,6 +41,9 @@ except ImportError:  # pragma: no cover
     openpyxl = None
 
 PINNED_VERSIONS = {"ROI": "v1.1", "LOC": "v2.0"}
+# The ROI Calculator v1.1 file ships with "v1.0" on its Cover (E8) while its
+# footers and Licence tab say v1.1, so both labels identify the same file.
+ACCEPTED_COVER_LABELS = {"ROI": {"v1.1", "v1.0"}, "LOC": {"v2.0"}}
 EDITION_NAMES = {
     "ROI": "AI Investment ROI Calculator v1.1",
     "LOC": "AI Investment ROI Model v2.0 — Location-Adjusted Edition",
@@ -65,8 +68,12 @@ _COMMON_SENTINELS = {
     "🚪 Gate Planner": ["E10", "E13"],
     "🔀 What-If Scenarios": ["C32", "C34"],
 }
+# ROI Calculator v1.1 ships Program Config C28 (Composite Risk Score) as a typed
+# value, not a formula, so C28 is not a sentinel for the standard edition. The
+# Location-Adjusted Edition calculates it (=SUM(C23:C27)) and keeps the check.
 SENTINELS = {
-    "ROI": _COMMON_SENTINELS,
+    "ROI": {sheet: [c for c in cells if not (sheet == "⚙️ Program Config" and c == "C28")]
+            for sheet, cells in _COMMON_SENTINELS.items()},
     "LOC": {
         **_COMMON_SENTINELS,
         "🌍 Market Config": ["C5", "C7", "C12", "C19", "C23"],
@@ -155,7 +162,7 @@ def check(path: Path, edition: str) -> dict:
     except Exception:  # noqa: BLE001
         found = ""
     res["version"] = found
-    if found and found != PINNED_VERSIONS[edition]:
+    if found and found not in ACCEPTED_COVER_LABELS[edition]:
         res["version_ok"] = False
         res["differences"].append(
             f"This file reports version {found}; this skill was built against "
